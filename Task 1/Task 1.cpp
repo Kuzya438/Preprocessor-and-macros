@@ -8,7 +8,7 @@
 #endif
 
 #if MODE == 1
-#define add(num1, num2) ((num1) + (num2))
+inline double add(double& num1, double& num2) { return num1 += num2; }
 #endif
 
 int main() {
